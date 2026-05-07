@@ -1,0 +1,319 @@
+* {
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  font-family: Arial, Helvetica, sans-serif;
+  background-color: #1a1a1a;
+  color: #ffffff;
+}
+
+header {
+  background-image:
+    linear-gradient(rgba(0, 0, 0, 0.6), rgba(0, 0, 0, 0.6)),
+    url("https://images.unsplash.com/photo-1585829365295-ab7cd400c167?w=1200&auto=format&fit=crop");
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+  height: 300px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.header-contenido {
+  background-color: rgba(0, 0, 0, 0.7);
+  padding: 30px 60px;
+  text-align: center;
+  border-radius: 8px;
+  border: 2px solid #f0c040;
+}
+
+.header-subtitulo {
+  color: #f0c040;
+  font-size: 0.9rem;
+  letter-spacing: 4px;
+  text-transform: uppercase;
+  margin-bottom: 12px;
+}
+
+header h1 {
+  font-size: 3.5rem;
+  color: white;
+  letter-spacing: 10px;
+  text-transform: uppercase;
+  margin-bottom: 12px;
+}
+
+.header-fecha {
+  color: #ccc;
+  font-size: 0.9rem;
+  letter-spacing: 1px;
+  line-height: 1.5;
+}
+
+nav {
+  background-color: #111;
+  padding: 15px;
+  text-align: center;
+  border-bottom: 3px solid #f0c040;
+}
+
+nav a {
+  display: inline-block;
+  text-decoration: none;
+  color: white;
+  padding: 8px 20px;
+  margin: 0 4px;
+  border-radius: 5px;
+  font-weight: bold;
+  letter-spacing: 1px;
+  font-size: 0.9rem;
+}
+
+nav a:hover {
+  background-color: #f0c040;
+  color: black;
+}
+
+main {
+  background-color: #f5f0e8;
+  padding: 20px 40px;
+}
+
+section {
+  background-color: white;
+  margin-bottom: 30px;
+  padding: 30px;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+  border-radius: 8px;
+}
+
+section h2 {
+  font-size: 1.8rem;
+  border-bottom: 4px solid #f0c040;
+  padding-bottom: 10px;
+  margin-bottom: 25px;
+  letter-spacing: 2px;
+  text-transform: uppercase;
+  color: #1a1a1a;
+}
+
+.articulo {
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+  margin-bottom: 30px;
+  padding-bottom: 30px;
+  border-bottom: 1px solid #e0d8c8;
+}
+
+.articulo-fila {
+  display: flex;
+  gap: 20px;
+}
+
+.articulo-contenido {
+  display: flex;
+  gap: 20px;
+  flex: 1;
+}
+
+.articulo-contenido img {
+  width: 180px;
+  height: 130px;
+  object-fit: cover;
+  border-radius: 8px;
+  border: 2px solid #f0c040;
+  flex-shrink: 0;
+}
+
+.texto-noticia {
+  column-count: 2;
+  column-gap: 20px;
+  line-height: 1.8;
+  text-align: justify;
+  hyphens: auto;
+  text-indent: 15px;
+  font-size: 0.95rem;
+  color: #333;
+}
+
+aside.dato-curioso {
+  background-color: #fff8e1;
+  border-left: 4px solid #f0c040;
+  border-radius: 0 8px 8px 0;
+  padding: 15px;
+  width: 190px;
+  min-width: 190px;
+  font-size: 0.85rem;
+  line-height: 1.6;
+  color: #555;
+}
+
+.boton-arriba {
+  display: inline-block;
+  align-self: flex-start;
+  text-decoration: none;
+  background-color: #f0c040;
+  color: #1a1a1a;
+  padding: 8px 20px;
+  border-radius: 50px;
+  font-size: 0.85rem;
+  font-weight: bold;
+  letter-spacing: 1px;
+  border: 5px solid #f0c040;
+  transition: all 0.3s;
+}
+
+.boton-arriba:hover {
+  background-color: #1a1a1a;
+  color: #f0c040;
+}
+
+footer {
+  background-color: #111;
+  color: white;
+  text-align: center;
+  padding: 25px;
+  letter-spacing: 1px;
+  font-size: 0.9rem;
+  border-top: 3px solid #f0c040;
+}
+
+footer a {
+  color: #f0c040;
+  text-decoration: none;
+  font-weight: bold;
+}
+
+footer a:hover {
+  text-decoration: underline;
+}
+
+/*MEDIA QUERY — TABLET
+   Sintaxis antigua: max-width
+   Se aplica cuando la pantalla
+   mide 860px o menos*/
+
+@media (max-width: 860px) {
+  /* El header más pequeño */
+  header {
+    height: 200px;
+  }
+
+  header h1 {
+    font-size: 2rem; /* título más pequeño */
+    letter-spacing: 4px;
+  }
+
+  .header-contenido {
+    padding: 20px 30px; /* menos relleno interior */
+  }
+
+  /* El texto de las noticias pasa a 1 columna */
+  .texto-noticia {
+    column-count: 1;
+  }
+
+  /* El aside desaparece en tablet */
+  aside.dato-curioso {
+    display: none;
+  }
+
+  /* Menos padding en el main */
+  main {
+    padding: 15px 20px;
+  }
+}
+
+/* ================================
+   MEDIA QUERY — MÓVIL
+   Sintaxis moderna: width <=
+   Se aplica cuando la pantalla
+   mide 600px o menos
+   ================================ */
+
+@media (width <= 600px) {
+  /* Header mucho más pequeño */
+  header {
+    height: 150px;
+  }
+
+  header h1 {
+    font-size: 1.4rem;
+    letter-spacing: 2px;
+  }
+
+  .header-subtitulo {
+    font-size: 0.7rem;
+    letter-spacing: 2px;
+  }
+
+  .header-fecha {
+    display: none; /* desaparece en móvil */
+  }
+
+  .header-contenido {
+    padding: 15px 20px;
+  }
+
+  /* El nav ocupa toda la altura que necesite */
+  nav {
+    padding: 10px 5px;
+  }
+
+  nav a {
+    padding: 6px 10px; /* botones más pequeños */
+    font-size: 0.75rem;
+    margin: 2px;
+  }
+
+  main {
+    padding: 10px; /* menos padding en móvil */
+  }
+
+  /* Las noticias en columna — imagen arriba, texto abajo */
+  .articulo-fila {
+    flex-direction: column; /* de fila pasa a columna */
+  }
+
+  .articulo-contenido {
+    flex-direction: column; /* imagen encima del texto */
+  }
+
+  /* La imagen ocupa todo el ancho */
+  .articulo-contenido img {
+    width: 100%;
+    height: 180px;
+  }
+
+  /* El texto a 1 columna */
+  .texto-noticia {
+    column-count: 1;
+    font-size: 1rem; /* letra más grande para leer en móvil */
+    text-indent: 0;
+  }
+
+  /* El aside desaparece en móvil */
+  aside.dato-curioso {
+    display: none;
+  }
+
+  /* El botón volver arriba más grande para poder hacer clic */
+  .boton-arriba {
+    width: 100%;
+    text-align: center;
+    padding: 12px;
+    font-size: 1rem;
+  }
+
+  section {
+    padding: 15px;
+  }
+
+  section h2 {
+    font-size: 1.2rem;
+  }
+}
