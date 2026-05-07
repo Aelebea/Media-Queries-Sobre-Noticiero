@@ -192,10 +192,7 @@ footer a:hover {
   text-decoration: underline;
 }
 
-/*MEDIA QUERY — TABLET
-   Sintaxis antigua: max-width
-   Se aplica cuando la pantalla
-   mide 860px o menos*/
+/*MEDIA QUERY: TABLET*/
 
 @media (max-width: 860px) {
   /* El header más pequeño */
@@ -228,12 +225,7 @@ footer a:hover {
   }
 }
 
-/* ================================
-   MEDIA QUERY — MÓVIL
-   Sintaxis moderna: width <=
-   Se aplica cuando la pantalla
-   mide 600px o menos
-   ================================ */
+/*MEDIA QUERY — MÓVIL*/
 
 @media (width <= 600px) {
   /* Header mucho más pequeño */
